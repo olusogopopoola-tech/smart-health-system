@@ -105,3 +105,8 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+prometheus-2.40.0.linux-amd64/
+*.tar.gz
+smart-health-system/prometheus-2.40.0.linux-amd64/
+smart-health-system/prometheus-2.40.0.linux-amd64.tar.gz
+node_modules/
